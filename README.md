@@ -1,17 +1,5 @@
 ## Hi there 👋, I'm Tan Jun Lin (Tommy)
 
-<p align="left">
-  <a href="https://tanjunlin0215.onrender.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Demo-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:tanjunlin0215@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
 I am a **Computer Science Graduate (Hons, Intelligent Computing)**, Software Engineer, and AI Developer. My expertise bridges **Machine Learning/Computer Vision** pipelines and **Enterprise Infrastructure/Virtualization**, backed by hands-on engineering experience at industry leaders like **Intel**. I thrive on creating ultra-efficient, bloat-free system architectures.
 
 ---
